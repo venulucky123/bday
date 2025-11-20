@@ -1,0 +1,334 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #ff9aee, #d0a4ff, #ffb6c1);
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Floating hearts */
+#hearts {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+/* Sparkles */
+#sparks {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+/* Balloons */
+#balloons {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.title {
+    margin-top: 30px;
+    color: #fff;
+    font-size: 30px;
+    text-shadow: 0 0 15px #ff64f9;
+}
+
+.container {
+    margin-top: 40px;
+}
+
+.gift-box {
+    background: rgba(255,255,255,0.3);
+    backdrop-filter: blur(12px);
+    padding: 20px;
+    width: 260px;
+    margin: 20px auto;
+    border-radius: 15px;
+    transition: 0.4s;
+    cursor: pointer;
+    border: 2px solid rgba(255,255,255,0.5);
+    box-shadow: 0 0 12px #ff6be9;
+}
+
+.gift-box:hover {
+    transform: scale(1.08);
+}
+
+.gift-img {
+    width: 100px;
+    height:100px;
+    filter: drop-shadow(0 0 10px #ff55dd);
+}
+
+.hidden {
+    display: none;
+}
+
+.final {
+    margin-top: 100px;
+    color: white;
+    animation: fadeIn 2s;
+}
+
+.glow {
+    font-size: 35px;
+    text-shadow: 0 0 20px #d770ff, 0 0 30px #ff9aec;
+}
+
+.sub {
+    text-shadow: 0 0 10px #ff9ad8;
+}
+
+.msg {
+    width: 70%;
+    margin: auto;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.restart {
+    margin-top: 30px;
+    padding: 12px 25px;
+    font-size: 18px;
+    background: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff9af0;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+.photo-card {
+    width: 200px;
+    height: 240px;
+    margin: 20px auto;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 3px solid #ffb3f1;
+    box-shadow: 0 0 25px #ff9aec, 0 0 35px #d57cff;
+    animation: flipIn 1s ease forwards, zoomPic 6s ease-in-out infinite alternate;
+    transform-style: preserve-3d;
+}
+
+@keyframes flipIn {
+    0% { transform: rotateY(-90deg); opacity: 0; }
+    100% { transform: rotateY(0deg); opacity: 1; }
+}
+
+@keyframes zoomPic {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.07); }
+}
+
+#sisterPic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#sisterPic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes cardGlow {
+    0% { box-shadow: 0 0 20px #ff9aec; }
+    100% { box-shadow: 0 0 45px #d57cff; }
+}
+
+.glow {
+    font-size: 35px;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow:
+        0 0 5px #ffb3f5,
+        0 0 10px #ff7de3,
+        0 0 20px #d47fff,
+        0 0 30px #b34cff,
+        0 0 40px #ff9af0;
+}
+
+.wait-page {
+    margin-top: 120px;
+    color: white;
+    animation: fadeIn 2s;
+}
+
+.wait-page h1 {
+    font-size: 32px;
+}
+
+.wait-page h2 {
+    margin-top: 15px;
+    font-size: 22px;
+}
+
+
+.love-hearts {
+    position: absolute;
+    width: 200px;
+    height: 240px;
+    margin: 0 auto;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.love-hearts span {
+    position: absolute;
+    color: #ff80c8;
+    animation: floatAround 3s linear infinite;
+    font-size: 18px;
+}
+
+@keyframes floatAround {
+    0% { transform: translate(0, 0); opacity: 1; }
+    100% { transform: translate(-30px, -50px); opacity: 0; }
+}
+
+.signature {
+    margin-top: 25px;
+    font-size: 20px;
+    color: #ffe3f7;
+    font-style: italic;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    border-right: 2px solid #fff;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: typing 3.5s steps(30), blink 0.7s infinite;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink {
+    50% { border-color: transparent; }
+}
+
+
+
+.envelope-container {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.envelope {
+    font-size: 60px;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+    display: inline-block;
+}
+
+.envelope:hover {
+    transform: scale(1.2) rotate(-5deg);
+}
+
+/* Letter card */
+.letter {
+    width: 80%;
+    max-width: 350px;
+    background: #ffe6f7;
+    padding: 20px;
+    text-align: left;
+    margin: 20px auto;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(255, 100, 200, 0.4);
+    animation: openLetter 0.6s ease forwards;
+}
+
+@keyframes openLetter {
+    0% { transform: scale(0.2); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.close-btn {
+    width: 100%;
+    margin-top: 15px;
+    background: #ff66c4;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.hidden {
+    display: none;
+}
+
+
+/* PHOTO + ENVELOPE SIDE BY SIDE */
+.final-flex {
+    display: flex;
+    justify-content: center;   /* keeps both items centered */
+    align-items: center;
+    gap: 20px;                 /* small gap so envelope is CLOSE to photo */
+    max-width: 600px;          /* limits width so they stay near */
+    margin: 0 auto;            /* centers the whole block */
+    margin-top: 30px;
+}
+
+
+/* Reduce photo size slightly for better balance */
+.photo-card img {
+    width: 230px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(200, 0, 150, 0.4);
+}
+
+/* Envelope styling */
+.envelope-container {
+    text-align: center;
+}
+
+.envelope {
+    font-size: 80px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.envelope:hover {
+    transform: scale(1.2) rotate(-6deg);
+}
+
+/* Letter card */
+.letter {
+    width: 260px;
+    background: #a7528c;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 100, 200, 0.5);
+    margin-top: 15px;
+    animation: openLetter 0.4s ease forwards;
+}
+
+@keyframes openLetter {
+    0% { transform: scale(0.2); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.close-btn {
+    width: 100%;
+    margin-top: 15px;
+    background: #ff66c4;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}

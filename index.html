@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sister 🎉</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" src="D:\bday\assets\bday.m4a" type="audio/mp4"></audio>
+
+<div id="hearts"></div>
+<div id="sparks"></div>
+<div id="balloons"></div>
+
+<div class="container" id="giftContainer">
+    <h1 class="title">A Magical Surprise For My Lovely Sister 🎀</h1>
+
+    <div class="gift-box" onclick="openGift(1)">
+        <img src="./gift.png" class="gift-img">
+        <p>Gift 1: Tap to Open 🎁</p>
+    </div>
+
+    <div class="gift-box hidden" id="gift2" onclick="openGift(2)">
+        <img src="./gift.png" class="gift-img">
+        <p>Gift 2: Tap to Open 🎁</p>
+    </div>
+
+    <div class="gift-box hidden" id="gift3" onclick="openGift(3)">
+        <img src="./gift.png" class="gift-img">
+        <p>Gift 3: Tap to Open 🎁</p>
+    </div>
+</div>
+
+<!-- Wait 5 seconds page -->
+<div class="wait-page hidden" id="waitPage">
+    <h1 class="glow">🎁 Preparing Your Final Surprise…</h1>
+    <h2 class="sub">Please wait <span id="timer">5</span> seconds 💗</h2>
+</div>
+
+<!-- Final surprise page -->
+<div class="final hidden" id="finalPage">
+   <!-- ⭐ FLEX BOX WRAPPER ⭐ -->
+    <div class="final-flex">
+        
+        <!-- Photo -->
+        <div class="photo-card">
+            <img id="sisterPic" src="" alt="Sister Photo">
+        </div>
+
+        <!-- Envelope -->
+        <div class="envelope-container">
+            <div class="envelope" onclick="openLetter()">
+                💌
+            </div>
+
+            <div class="letter hidden" id="letterCard">
+                
+                <h2>My Dear Sister ❤️</h2>
+                <p>
+        We may not share the same blood,<br>
+         You’re the sister life gifted me,<br>
+          A precious bond, pure and absolute.<br>
+          On your birthday, I pray,<br>
+        
+         May your dreams rise and bloom.<br>
+         May happiness surround you,<br>
+         And love fill every room.<br>
+
+        Happy Birthday my sister,<br>
+        A blessing God wrote into my story.<br>
+ 
+        I love you endlessly, my dear sister 💜✨<br>
+                    I love you endlessly, Pooja 💗✨
+                </p>
+                <button onclick="closeLetter()" class="close-btn">Close</button>
+            </div>
+        </div>
+
+   
+</div>
+
+
+    <h1 class="glow">🎉 Happy Birthday My Dear Sister Pooja 🎉</h1>
+    <h2 class="sub">You Are My Forever Favorite Person 💖</h2>
+
+    <p class="msg">
+       Thank you for every memory, every laugh, every fight, every advice<br>
+        — you made my life richer in ways I cannot explain.<br>
+
+Protect her from every worry and every hidden pain.<br>
+Guide her steps, strengthen her faith, and keep her surrounded with good people and good energy.
+
+May every dream she holds in her heart start turning into reality.<br>
+May her hard work shine, her kindness return to her doubled, and her path be filled with opportunities. 
+    </p>
+    <p class="signature">— From your loving brother Venugopal 💗</p>
+
+    <button onclick="location.reload()" class="restart">Replay 🎁</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
